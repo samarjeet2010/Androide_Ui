@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">my project</string>
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+    <string name="back">Back</string>
+    <string name="history">History</string>
+    <string name="download">Download</string>
+    <string name="Home">Home</string>
+    <string name="user_name">User name</string>
+    <string name="user_email">User Email</string>
+    <string name="school_education">School Education</string>
+    <string name="never_trust_anyone_who_has_not_brought_a_book_with_them">Never trust anyone who has not brought a book with them</string>
+    <string name="maths">Maths</string>
+</resources>
